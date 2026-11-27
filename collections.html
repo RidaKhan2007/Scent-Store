@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Collections — ScentStory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand-logo">ScentStory</a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html">HOME</a>
+                <a href="collections.html">COLLECTIONS</a>
+                <a href="about.html">OUR STORY</a>
+                <a href="index.html#gift-box">GIFT BOXES</a>
+                <a href="index.html#mini-perfumes">MINI SET</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="collections.html" class="icon-btn" aria-label="Search Fragrances">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="about.html" class="icon-btn" aria-label="About ScentStory">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="bag-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+            <a href="index.html">HOME</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">OUR STORY</a>
+            <a href="index.html#gift-box">GIFT BOXES</a>
+            <a href="index.html#mini-perfumes">MINI SET</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h1 class="section-title">All Perfumes</h1>
+                    <p class="section-subtitle">Soft, lovely perfumes for every mood</p>
+                </div>
+
+                <div class="mood-filters">
+                    <button type="button" class="mood-btn active" data-filter="all">All Moods</button>
+                    <button type="button" class="mood-btn" data-filter="warm">Warm &amp; Cozy</button>
+                    <button type="button" class="mood-btn" data-filter="floral">Soft &amp; Flowery</button>
+                    <button type="button" class="mood-btn" data-filter="woody">Woody &amp; Fresh</button>
+                    <button type="button" class="mood-btn" data-filter="fresh">Fresh &amp; Clean</button>
+                </div>
+
+                <div class="products-grid">
+                    <article class="product-card" data-mood="warm">
+                        <img src="images/perfume-amber.jpg" alt="Amber Glow" />
+                        <div class="product-info">
+                            <h3>Amber Glow</h3>
+                            <p class="scent-notes">Warm Amber · Sweet Spice · Cardamom</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,999</span>
+                                <button type="button" class="btn-add" data-name="Amber Glow" data-price="1999"
+                                    data-image="images/perfume-amber.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="floral">
+                        <img src="images/perfume-blush.jpg" alt="Rose Petal" />
+                        <div class="product-info">
+                            <h3>Rose Petal</h3>
+                            <p class="scent-notes">Soft Rose · Sweet Fig · Musk</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,999</span>
+                                <button type="button" class="btn-add" data-name="Rose Petal" data-price="1999"
+                                    data-image="images/perfume-blush.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="woody">
+                        <img src="images/perfume-moss.jpg" alt="Midnight Scent" />
+                        <div class="product-info">
+                            <h3>Midnight Scent</h3>
+                            <p class="scent-notes">Warm Cedar · Soft Moss · Woody</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,499</span>
+                                <button type="button" class="btn-add" data-name="Midnight Scent" data-price="2499"
+                                    data-image="images/perfume-moss.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="fresh">
+                        <img src="images/hero-perfume.jpg" alt="Vanilla Dream" />
+                        <div class="product-info">
+                            <h3>Vanilla Dream</h3>
+                            <p class="scent-notes">Soft Sandalwood · White Tea · Fresh</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,999</span>
+                                <button type="button" class="btn-add" data-name="Vanilla Dream" data-price="1999"
+                                    data-image="images/hero-perfume.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="warm">
+                        <img src="images/perfume-oud.jpg" alt="Oud Love" />
+                        <div class="product-info">
+                            <h3>Oud Love</h3>
+                            <p class="scent-notes">Rich Oud · Warm Amber · Sweet Vanilla</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,999</span>
+                                <button type="button" class="btn-add" data-name="Oud Love" data-price="2999"
+                                    data-image="images/perfume-oud.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="floral">
+                        <img src="images/perfume-jasmin.jpg" alt="Jasmine Glow" />
+                        <div class="product-info">
+                            <h3>Jasmine Glow</h3>
+                            <p class="scent-notes">Sweet Jasmine · Soft Musk · Night Bloom</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,199</span>
+                                <button type="button" class="btn-add" data-name="Jasmine Glow" data-price="2199"
+                                    data-image="images/perfume-jasmin.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="fresh">
+                        <img src="images/perfume-velvet.jpg" alt="Musk Magic" />
+                        <div class="product-info">
+                            <h3>Musk Magic</h3>
+                            <p class="scent-notes">Soft Musk · Powdery · Sweet Vanilla</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,799</span>
+                                <button type="button" class="btn-add" data-name="Musk Magic" data-price="1799"
+                                    data-image="images/perfume-velvet.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="woody">
+                        <img src="images/perfume-foret.jpg" alt="Forest Rain" />
+                        <div class="product-info">
+                            <h3>Forest Rain</h3>
+                            <p class="scent-notes">Fresh Vetiver · Cedarwood · Green Moss</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,299</span>
+                                <button type="button" class="btn-add" data-name="Forest Rain" data-price="2299"
+                                    data-image="images/perfume-foret.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ScentStory. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

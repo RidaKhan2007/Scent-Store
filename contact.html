@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us — ScentStory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand-logo">ScentStory</a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html">HOME</a>
+                <a href="collections.html">COLLECTIONS</a>
+                <a href="about.html">OUR STORY</a>
+                <a href="index.html#gift-box">GIFT BOXES</a>
+                <a href="index.html#mini-perfumes">MINI SET</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="collections.html" class="icon-btn" aria-label="Search Fragrances">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="about.html" class="icon-btn" aria-label="About ScentStory">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="bag-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+            <a href="index.html">HOME</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">OUR STORY</a>
+            <a href="index.html#gift-box">GIFT BOXES</a>
+            <a href="index.html#mini-perfumes">MINI SET</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-block">
+            <div class="container contact-container">
+                <div class="contact-header-box">
+                    <span class="eyebrow">Contact Us</span>
+                    <h1 class="section-title">Talk To Us - We Love To Hear From You</h1>
+                    <p class="story-text">
+                        Have a question about your perfume, order, or gift box? Message us, we reply fast!
+                    </p>
+                </div>
+
+                <!-- OWNER: Put your real WhatsApp number, Instagram link, Email here -->
+                <div class="contact-buttons-row">
+                    <a href="https://wa.me/923000000000" target="_blank" rel="noopener noreferrer"
+                        class="btn contact-btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+                    </a>
+                    <a href="https://instagram.com/scentstory" target="_blank" rel="noopener noreferrer"
+                        class="btn contact-btn-instagram">
+                        <i class="fa-brands fa-instagram"></i> Instagram @scentstory
+                    </a>
+                    <a href="mailto:hello@scentstory.pk" class="btn btn-dark">
+                        <i class="fa-regular fa-envelope"></i> Email Us
+                    </a>
+                </div>
+
+                <div class="contact-form-card">
+                    <h2 class="gift-step-title" style="margin-bottom: 16px;">Send Us A Message</h2>
+                    <form id="contact-whatsapp-form">
+                        <div class="form-field" style="margin-bottom: 16px;">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="Enter your name" />
+                        </div>
+                        <div class="form-field" style="margin-bottom: 20px;">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" rows="4" class="form-control"
+                                placeholder="Write your question about a perfume, order, or gift box..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ScentStory. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "scent-story-19",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

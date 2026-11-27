@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Bag &amp; Checkout — ScentStory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand-logo">ScentStory</a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html">HOME</a>
+                <a href="collections.html">COLLECTIONS</a>
+                <a href="about.html">OUR STORY</a>
+                <a href="index.html#gift-box">GIFT BOXES</a>
+                <a href="index.html#mini-perfumes">MINI SET</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="collections.html" class="icon-btn" aria-label="Search Fragrances">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="about.html" class="icon-btn" aria-label="About ScentStory">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="bag-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+            <a href="index.html">HOME</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">OUR STORY</a>
+            <a href="index.html#gift-box">GIFT BOXES</a>
+            <a href="index.html#mini-perfumes">MINI SET</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h1 class="section-title">Your Shopping Bag</h1>
+                    <a href="collections.html" class="text-link">Continue Shopping</a>
+                </div>
+
+                <div id="cart-checkout-view" class="cart-page-grid">
+                    <div class="mood-card">
+                        <h3>Selected Items</h3>
+                        <p class="scent-notes" style="margin-bottom: 12px;">
+                            Items in bag: <strong id="cart-total-items">0</strong>
+                        </p>
+                        <div id="cart-items-container" class="cart-items-list"></div>
+                    </div>
+
+                    <div class="mood-card">
+                        <h3>Order Summary</h3>
+                        <p class="scent-notes" style="margin-top: 8px;">
+                            Free sample bottle included with every order.
+                        </p>
+
+                        <div class="cart-total-bar">
+                            <span class="cart-total-label">Total Amount</span>
+                            <span id="cart-total-amount" class="cart-total-amount">Rs. 0</span>
+                        </div>
+
+                        <div style="margin-top: 22px; display: flex; gap: 12px; flex-wrap: wrap;">
+                            <button type="button" id="open-checkout-btn" class="btn btn-dark">Checkout</button>
+                            <button type="button" id="clear-cart-btn" class="btn btn-outline">Clear Bag</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="checkout-form-panel" class="checkout-panel" hidden>
+                    <span class="eyebrow">Checkout</span>
+                    <h2 class="section-title">Your Delivery Details</h2>
+
+                    <form id="checkout-form" novalidate>
+                        <div class="checkout-grid">
+                            <div class="form-field">
+                                <label for="customer-name">Full Name *</label>
+                                <input type="text" id="customer-name" name="fullName" class="form-control"
+                                    placeholder="Enter your full name" />
+                                <span class="field-error-msg" data-error-for="customer-name"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="customer-phone">Phone Number *</label>
+                                <input type="tel" id="customer-phone" name="phone" class="form-control"
+                                    placeholder="03XX-XXXXXXX" />
+                                <span class="field-error-msg" data-error-for="customer-phone"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="customer-email">Email *</label>
+                                <input type="email" id="customer-email" name="email" class="form-control"
+                                    placeholder="you@example.com" />
+                                <span class="field-error-msg" data-error-for="customer-email"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="customer-city">City *</label>
+                                <select id="customer-city" name="city" class="form-control">
+                                    <option value="">Select City</option>
+                                    <option value="Karachi">Karachi</option>
+                                    <option value="Lahore">Lahore</option>
+                                    <option value="Islamabad">Islamabad</option>
+                                    <option value="Rawalpindi">Rawalpindi</option>
+                                    <option value="Faisalabad">Faisalabad</option>
+                                    <option value="Multan">Multan</option>
+                                    <option value="Peshawar">Peshawar</option>
+                                    <option value="Quetta">Quetta</option>
+                                </select>
+                                <span class="field-error-msg" data-error-for="customer-city"></span>
+                            </div>
+
+                            <div class="form-field form-field-full">
+                                <label for="customer-address">Complete Address *</label>
+                                <input type="text" id="customer-address" name="address" class="form-control"
+                                    placeholder="House / flat number, street, area" />
+                                <span class="field-error-msg" data-error-for="customer-address"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="customer-postal">Postal Code *</label>
+                                <input type="text" id="customer-postal" name="postalCode" class="form-control"
+                                    placeholder="e.g. 75500" />
+                                <span class="field-error-msg" data-error-for="customer-postal"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <span class="radio-group-label">Payment Method *</span>
+                                <div class="radio-options">
+                                    <label class="radio-option">
+                                        <input type="radio" name="paymentMethod" value="Cash on Delivery" />
+                                        <span>Cash on Delivery</span>
+                                    </label>
+                                    <label class="radio-option">
+                                        <input type="radio" name="paymentMethod" value="JazzCash" />
+                                        <span>JazzCash</span>
+                                    </label>
+                                    <label class="radio-option">
+                                        <input type="radio" name="paymentMethod" value="Bank Transfer" />
+                                        <span>Bank Transfer</span>
+                                    </label>
+                                </div>
+                                <span class="field-error-msg" data-error-for="payment-method"></span>
+                            </div>
+
+                            <div id="jazzcash-details" class="form-field form-field-full payment-extra-box" hidden>
+                                <div class="payment-info-note">
+                                    Please send payment to ScentStory JazzCash: <strong>03XX-XXXXXXX</strong> - Then
+                                    enter TID here
+                                </div>
+                                <div class="checkout-grid" style="margin-top: 12px;">
+                                    <div class="form-field">
+                                        <label for="jazzcash-number">Your JazzCash Number *</label>
+                                        <input type="tel" id="jazzcash-number" name="jazzcashNumber"
+                                            class="form-control" placeholder="03XX-XXXXXXX" />
+                                        <span class="field-error-msg" data-error-for="jazzcash-number"></span>
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="jazzcash-tid">JazzCash Transaction ID / TID *</label>
+                                        <input type="text" id="jazzcash-tid" name="jazzcashTid" class="form-control"
+                                            placeholder="Enter JazzCash TID" />
+                                        <span class="field-error-msg" data-error-for="jazzcash-tid"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="bank-transfer-details" class="form-field form-field-full payment-extra-box" hidden>
+                                <div class="payment-info-note">
+                                    Please transfer to ScentStory Bank Account: <strong>Meezan Bank</strong> - Title:
+                                    <strong>ScentStory</strong> - Account No: <strong>0101-XXXXXXX</strong> - IBAN:
+                                    <strong>PKXX...</strong>
+                                </div>
+                                <div class="checkout-grid" style="margin-top: 12px;">
+                                    <div class="form-field">
+                                        <label for="bank-account-title">Your Bank / Account Title *</label>
+                                        <input type="text" id="bank-account-title" name="bankAccountTitle"
+                                            class="form-control" placeholder="e.g. Meezan Bank - Ali Khan" />
+                                        <span class="field-error-msg" data-error-for="bank-account-title"></span>
+                                    </div>
+                                    <div class="form-field">
+                                        <label for="bank-reference">Bank Transaction Reference / Receipt No *</label>
+                                        <input type="text" id="bank-reference" name="bankReference" class="form-control"
+                                            placeholder="Enter reference or receipt number" />
+                                        <span class="field-error-msg" data-error-for="bank-reference"></span>
+                                    </div>
+                                    <div class="form-field form-field-full">
+                                        <label for="bank-screenshot">Upload Payment Screenshot (optional)</label>
+                                        <input type="file" id="bank-screenshot" name="bankScreenshot"
+                                            class="form-control" accept="image/*" />
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-field form-field-full">
+                                <label for="customer-note">Gift Message / Note (Optional)</label>
+                                <input type="text" id="customer-note" name="note" class="form-control"
+                                    placeholder="Optional gift note or delivery note" />
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 24px;">
+                            <button type="submit" id="place-order-btn" class="btn btn-dark">PLACE ORDER</button>
+                        </div>
+                    </form>
+                </div>
+
+                <div id="order-success-section" class="order-success-box" hidden>
+                    <span class="eyebrow">Order Confirmed</span>
+                    <h2 class="order-success-title">Your Order Is Successful!</h2>
+                    <p class="scent-notes">Thank you for shopping with ScentStory.</p>
+
+                    <div class="order-meta-list">
+                        <p>Order ID: <strong id="confirmed-order-id">#SS-1234</strong></p>
+                        <p>Customer Name: <strong id="confirmed-customer-name"></strong></p>
+                        <p>Address: <strong id="confirmed-customer-address"></strong></p>
+                        <p>Payment Method: <strong id="confirmed-payment-method"></strong></p>
+                        <p>Total Amount: <strong id="confirmed-total-amount">Rs. 0</strong></p>
+                    </div>
+
+                    <a href="index.html" id="continue-shopping-btn" class="btn btn-dark">Continue Shopping</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ScentStory. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

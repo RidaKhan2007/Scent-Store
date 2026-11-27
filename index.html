@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ScentStory — Fine Fragrances</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@500;600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="index.html" class="brand-logo">ScentStory</a>
+
+            <nav class="nav-links" aria-label="Primary Navigation">
+                <a href="index.html">HOME</a>
+                <a href="collections.html">COLLECTIONS</a>
+                <a href="about.html">OUR STORY</a>
+                <a href="#gift-box">GIFT BOXES</a>
+                <a href="#mini-perfumes">MINI SET</a>
+            </nav>
+
+            <div class="nav-icons">
+                <a href="collections.html" class="icon-btn" aria-label="Search Fragrances">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </a>
+                <a href="about.html" class="icon-btn" aria-label="About ScentStory">
+                    <i class="fa-regular fa-user"></i>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Shopping Bag">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="bag-count">0</span>
+                </a>
+                <button type="button" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav id="mobile-nav-drawer" class="mobile-nav-drawer" aria-label="Mobile Navigation">
+            <a href="index.html">HOME</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">OUR STORY</a>
+            <a href="#gift-box">GIFT BOXES</a>
+            <a href="#mini-perfumes">MINI SET</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="images/hero-bottle.jpg" class="hero-bg"
+                alt="ScentStory luxury rectangular glass perfume bottle" />
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title">Find Your Perfect Perfume</h1>
+                    <p class="hero-text">
+                        Soft, long-lasting perfumes made with love, for every day.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#best-sellers" class="btn btn-dark">SHOP NOW</a>
+                        <a href="#moods" class="btn btn-outline">EXPLORE BY MOOD</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Perfumes -->
+        <section id="collections" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Perfumes</h2>
+                    <a href="collections.html" class="text-link">See All Perfumes</a>
+                </div>
+
+                <div class="featured-grid">
+                    <article class="featured-card">
+                        <img src="images/perfume-amber.jpg" alt="Amber Glow" />
+                        <h3>Amber Glow</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/perfume-blush.jpg" alt="Rose Petal" />
+                        <h3>Rose Petal</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/perfume-moss.jpg" alt="Midnight Scent" />
+                        <h3>Midnight Scent</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/hero-perfume.jpg" alt="Vanilla Dream" />
+                        <h3>Vanilla Dream</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/perfume-oud.jpg" alt="Oud Love" />
+                        <h3>Oud Love</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/perfume-jasmin.jpg" alt="Jasmine Glow" />
+                        <h3>Jasmine Glow</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/perfume-velvet.jpg" alt="Musk Magic" />
+                        <h3>Musk Magic</h3>
+                    </article>
+
+                    <article class="featured-card">
+                        <img src="images/perfume-foret.jpg" alt="Forest Rain" />
+                        <h3>Forest Rain</h3>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section id="best-sellers" class="section-block soft-surface">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Best Sellers</h2>
+                    <p class="section-subtitle">Our most loved perfumes</p>
+                </div>
+
+                <div class="products-grid">
+                    <article class="product-card" data-mood="warm">
+                        <img src="images/perfume-amber.jpg" alt="Amber Glow" />
+                        <div class="product-info">
+                            <h3>Amber Glow</h3>
+                            <p class="scent-notes">Warm Amber · Sweet Spice · Cardamom</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,999</span>
+                                <button type="button" class="btn-add" data-name="Amber Glow" data-price="1999"
+                                    data-image="images/perfume-amber.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="floral">
+                        <img src="images/perfume-blush.jpg" alt="Rose Petal" />
+                        <div class="product-info">
+                            <h3>Rose Petal</h3>
+                            <p class="scent-notes">Soft Rose · Sweet Fig · Musk</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,999</span>
+                                <button type="button" class="btn-add" data-name="Rose Petal" data-price="1999"
+                                    data-image="images/perfume-blush.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="woody">
+                        <img src="images/perfume-moss.jpg" alt="Midnight Scent" />
+                        <div class="product-info">
+                            <h3>Midnight Scent</h3>
+                            <p class="scent-notes">Warm Cedar · Soft Moss · Woody</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,499</span>
+                                <button type="button" class="btn-add" data-name="Midnight Scent" data-price="2499"
+                                    data-image="images/perfume-moss.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="fresh">
+                        <img src="images/hero-perfume.jpg" alt="Vanilla Dream" />
+                        <div class="product-info">
+                            <h3>Vanilla Dream</h3>
+                            <p class="scent-notes">Soft Sandalwood · White Tea · Fresh</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,999</span>
+                                <button type="button" class="btn-add" data-name="Vanilla Dream" data-price="1999"
+                                    data-image="images/hero-perfume.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="warm">
+                        <img src="images/perfume-oud.jpg" alt="Oud Love" />
+                        <div class="product-info">
+                            <h3>Oud Love</h3>
+                            <p class="scent-notes">Rich Oud · Warm Amber · Sweet Vanilla</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,999</span>
+                                <button type="button" class="btn-add" data-name="Oud Love" data-price="2999"
+                                    data-image="images/perfume-oud.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="floral">
+                        <img src="images/perfume-jasmin.jpg" alt="Jasmine Glow" />
+                        <div class="product-info">
+                            <h3>Jasmine Glow</h3>
+                            <p class="scent-notes">Sweet Jasmine · Soft Musk · Night Bloom</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,199</span>
+                                <button type="button" class="btn-add" data-name="Jasmine Glow" data-price="2199"
+                                    data-image="images/perfume-jasmin.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="fresh">
+                        <img src="images/perfume-velvet.jpg" alt="Musk Magic" />
+                        <div class="product-info">
+                            <h3>Musk Magic</h3>
+                            <p class="scent-notes">Soft Musk · Powdery · Sweet Vanilla</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 1,799</span>
+                                <button type="button" class="btn-add" data-name="Musk Magic" data-price="1799"
+                                    data-image="images/perfume-velvet.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-mood="woody">
+                        <img src="images/perfume-foret.jpg" alt="Forest Rain" />
+                        <div class="product-info">
+                            <h3>Forest Rain</h3>
+                            <p class="scent-notes">Fresh Vetiver · Cedarwood · Green Moss</p>
+                            <div class="product-bottom">
+                                <span class="price">Rs. 2,299</span>
+                                <button type="button" class="btn-add" data-name="Forest Rain" data-price="2299"
+                                    data-image="images/perfume-foret.jpg">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop by Mood -->
+        <section id="moods" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Shop by Mood</h2>
+                    <p class="section-subtitle">Choose your favourite mood</p>
+                </div>
+
+                <div class="mood-filters">
+                    <button type="button" class="mood-btn active" data-filter="all">All Moods</button>
+                    <button type="button" class="mood-btn" data-filter="warm">Warm &amp; Cozy</button>
+                    <button type="button" class="mood-btn" data-filter="floral">Soft &amp; Flowery</button>
+                    <button type="button" class="mood-btn" data-filter="woody">Woody &amp; Fresh</button>
+                    <button type="button" class="mood-btn" data-filter="fresh">Fresh &amp; Clean</button>
+                </div>
+
+                <div class="mood-grid">
+                    <div class="mood-card">
+                        <img src="images/perfume-amber.jpg" alt="Warm & Cozy perfume bottle" class="mood-card-img" />
+                        <h3>Warm &amp; Cozy</h3>
+                        <p>Warm amber and soft spices, perfect for evenings.</p>
+                        <button type="button" class="btn btn-outline mood-shop-btn" data-filter="warm">SHOP THIS
+                            MOOD</button>
+                    </div>
+
+                    <div class="mood-card">
+                        <img src="images/perfume-blush.jpg" alt="Soft & Flowery perfume bottle" class="mood-card-img" />
+                        <h3>Soft &amp; Flowery</h3>
+                        <p>Soft rose petals and sweet fig, very gentle.</p>
+                        <button type="button" class="btn btn-outline mood-shop-btn" data-filter="floral">SHOP THIS
+                            MOOD</button>
+                    </div>
+
+                    <div class="mood-card">
+                        <img src="images/perfume-moss.jpg" alt="Woody & Fresh perfume bottle" class="mood-card-img" />
+                        <h3>Woody &amp; Fresh</h3>
+                        <p>Fresh forest, woody smell, soft and earthy.</p>
+                        <button type="button" class="btn btn-outline mood-shop-btn" data-filter="woody">SHOP THIS
+                            MOOD</button>
+                    </div>
+
+                    <div class="mood-card">
+                        <img src="images/hero-perfume.jpg" alt="Fresh & Clean perfume bottle" class="mood-card-img" />
+                        <h3>Fresh &amp; Clean</h3>
+                        <p>Fresh lemon, white tea, and soft sandalwood.</p>
+                        <button type="button" class="btn btn-outline mood-shop-btn" data-filter="fresh">SHOP THIS
+                            MOOD</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Build Your Own Mini Set -->
+        <section id="mini-perfumes" class="section-block soft-surface">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Make Your Own Mini Set - Choose Any 3 You Love</h2>
+                    <p class="section-subtitle">Rs. 1,499 for any 3 minis (10ml each)</p>
+                </div>
+
+                <div class="mini-builder-box">
+                    <p class="scent-notes" style="margin-bottom: 0;">
+                        Pick any 3 mini bottles (10ml each) to make your own set for <strong>Rs. 1,499</strong>.
+                    </p>
+
+                    <div class="mini-options-grid">
+                        <div class="mini-choice-card" data-mini-name="Amber Glow"
+                            data-mini-img="images/perfume-amber.jpg">
+                            <img src="images/perfume-amber.jpg" alt="Amber Glow 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Amber Glow</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Amber Glow" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Amber Glow">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Rose Petal"
+                            data-mini-img="images/perfume-blush.jpg">
+                            <img src="images/perfume-blush.jpg" alt="Rose Petal 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Rose Petal</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Rose Petal" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Rose Petal">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Midnight Scent"
+                            data-mini-img="images/perfume-moss.jpg">
+                            <img src="images/perfume-moss.jpg" alt="Midnight Scent 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Midnight Scent</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Midnight Scent" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Midnight Scent">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Vanilla Dream"
+                            data-mini-img="images/hero-perfume.jpg">
+                            <img src="images/hero-perfume.jpg" alt="Vanilla Dream 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Vanilla Dream</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Vanilla Dream" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Vanilla Dream">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Oud Love" data-mini-img="images/perfume-oud.jpg">
+                            <img src="images/perfume-oud.jpg" alt="Oud Love 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Oud Love</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Oud Love" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Oud Love">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Jasmine Glow"
+                            data-mini-img="images/perfume-jasmin.jpg">
+                            <img src="images/perfume-jasmin.jpg" alt="Jasmine Glow 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Jasmine Glow</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Jasmine Glow" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Jasmine Glow">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Musk Magic"
+                            data-mini-img="images/perfume-velvet.jpg">
+                            <img src="images/perfume-velvet.jpg" alt="Musk Magic 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Musk Magic</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Musk Magic" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Musk Magic">SELECT</button>
+                        </div>
+
+                        <div class="mini-choice-card" data-mini-name="Forest Rain"
+                            data-mini-img="images/perfume-foret.jpg">
+                            <img src="images/perfume-foret.jpg" alt="Forest Rain 10ml mini" class="mini-choice-img" />
+                            <div class="mini-choice-top">
+                                <h3 class="mini-choice-title">Forest Rain</h3>
+                                <label class="mini-select-label">
+                                    <input type="checkbox" class="mini-checkbox" value="Forest Rain" />
+                                    <span>Select</span>
+                                </label>
+                            </div>
+                            <button type="button" class="btn-add mini-toggle-btn"
+                                data-mini-name="Forest Rain">SELECT</button>
+                        </div>
+                    </div>
+
+                    <p id="mini-builder-message" class="mini-feedback-msg"></p>
+
+                    <div id="mini-set-preview" class="mini-preview-bar" hidden>
+                        <div>
+                            <span class="eyebrow" style="margin-bottom: 4px;">Your Mini Set</span>
+                            <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 1.55rem;">3 x 10ml Custom
+                                Trio — Rs. 1,499</h3>
+                            <div id="mini-preview-bottles" class="mini-preview-bottles"></div>
+                        </div>
+                        <button type="button" id="add-mini-set-btn" class="btn btn-dark">ADD MY MINI SET TO
+                            CART</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Make Your Own Gift Box -->
+        <section id="gift-box" class="section-block">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Make Your Own Gift Box</h2>
+                    <p class="section-subtitle">Perfume Price + Rs. 300 Gift Box Packing</p>
+                </div>
+
+                <div class="gift-builder-box">
+                    <p class="scent-notes" style="margin-bottom: 0;">
+                        Pick any perfume you love, put it in our pretty gift box, and add a lovely card with your own
+                        message.
+                    </p>
+
+                    <div class="gift-step">
+                        <h3 class="gift-step-title">Step 1 — Choose Any 1 Perfume For Your Box</h3>
+                        <div class="gift-perfumes-grid">
+                            <button type="button" class="gift-perfume-card" data-gift-name="Amber Glow"
+                                data-gift-price="1999" data-gift-img="images/perfume-amber.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-amber.jpg" alt="Amber Glow" />
+                                <span class="gift-perfume-name">Amber Glow</span>
+                                <span class="gift-perfume-price">Rs. 1,999</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Rose Petal"
+                                data-gift-price="1999" data-gift-img="images/perfume-blush.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-blush.jpg" alt="Rose Petal" />
+                                <span class="gift-perfume-name">Rose Petal</span>
+                                <span class="gift-perfume-price">Rs. 1,999</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Midnight Scent"
+                                data-gift-price="2499" data-gift-img="images/perfume-moss.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-moss.jpg" alt="Midnight Scent" />
+                                <span class="gift-perfume-name">Midnight Scent</span>
+                                <span class="gift-perfume-price">Rs. 2,499</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Vanilla Dream"
+                                data-gift-price="1999" data-gift-img="images/hero-perfume.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/hero-perfume.jpg" alt="Vanilla Dream" />
+                                <span class="gift-perfume-name">Vanilla Dream</span>
+                                <span class="gift-perfume-price">Rs. 1,999</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Oud Love"
+                                data-gift-price="2999" data-gift-img="images/perfume-oud.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-oud.jpg" alt="Oud Love" />
+                                <span class="gift-perfume-name">Oud Love</span>
+                                <span class="gift-perfume-price">Rs. 2,999</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Jasmine Glow"
+                                data-gift-price="2199" data-gift-img="images/perfume-jasmin.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-jasmin.jpg" alt="Jasmine Glow" />
+                                <span class="gift-perfume-name">Jasmine Glow</span>
+                                <span class="gift-perfume-price">Rs. 2,199</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Musk Magic"
+                                data-gift-price="1799" data-gift-img="images/perfume-velvet.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-velvet.jpg" alt="Musk Magic" />
+                                <span class="gift-perfume-name">Musk Magic</span>
+                                <span class="gift-perfume-price">Rs. 1,799</span>
+                            </button>
+
+                            <button type="button" class="gift-perfume-card" data-gift-name="Forest Rain"
+                                data-gift-price="2299" data-gift-img="images/perfume-foret.jpg">
+                                <span class="gift-check-badge" aria-hidden="true">✓</span>
+                                <img src="images/perfume-foret.jpg" alt="Forest Rain" />
+                                <span class="gift-perfume-name">Forest Rain</span>
+                                <span class="gift-perfume-price">Rs. 2,299</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="gift-step">
+                        <h3 class="gift-step-title">Step 2 — Add A Pretty Card</h3>
+                        <label class="gift-card-checkbox-row">
+                            <input type="checkbox" id="gift-add-card-checkbox" />
+                            <span>Yes, add a pretty card - FREE</span>
+                        </label>
+
+                        <div id="gift-card-options" class="gift-card-options" hidden>
+                            <div class="gift-card-designs">
+                                <button type="button" class="gift-card-design-btn active" data-card-style="pink"
+                                    data-card-label="Pink Floral Card">
+                                    <span class="card-swatch card-swatch-pink">❀</span>
+                                    <span>Pink Floral Card</span>
+                                </button>
+                                <button type="button" class="gift-card-design-btn" data-card-style="cream"
+                                    data-card-label="Cream Gold Card">
+                                    <span class="card-swatch card-swatch-cream">✦</span>
+                                    <span>Cream Gold Card</span>
+                                </button>
+                                <button type="button" class="gift-card-design-btn" data-card-style="black"
+                                    data-card-label="Black Luxury Card">
+                                    <span class="card-swatch card-swatch-black">★</span>
+                                    <span>Black Luxury Card</span>
+                                </button>
+                            </div>
+
+                            <div class="form-field" style="margin-top: 14px;">
+                                <label for="gift-card-message">Your Card Message</label>
+                                <input type="text" id="gift-card-message" class="form-control"
+                                    placeholder="Write anything on your card - e.g. Happy Birthday, I Love You, For My Best Friend" />
+                            </div>
+
+                            <div id="gift-card-live-preview" class="gift-card-live-preview card-theme-pink">
+                                <span class="gift-card-preview-tag">Pink Floral Card</span>
+                                <p id="gift-card-preview-text" class="gift-card-handwriting">Your message will appear
+                                    here...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gift-step">
+                        <h3 class="gift-step-title">Step 3 — Your Gift Box Preview</h3>
+                        <div class="gift-preview-bar">
+                            <div class="gift-preview-visuals">
+                                <div class="gift-preview-slot">
+                                    <img src="images/gift-box.jpg" alt="ScentStory Gift Box" />
+                                    <span>Gift Box (Rs. 300)</span>
+                                </div>
+                                <div id="gift-preview-perfume-slot" class="gift-preview-slot" hidden>
+                                    <img id="gift-preview-perfume-img" src="images/perfume-amber.jpg"
+                                        alt="Selected Perfume" />
+                                    <span id="gift-preview-perfume-label">Perfume</span>
+                                </div>
+                                <div id="gift-preview-card-slot" class="gift-preview-slot" hidden>
+                                    <div id="gift-preview-mini-card" class="gift-preview-mini-card card-theme-pink">
+                                        <span id="gift-preview-mini-card-text">Happy Birthday</span>
+                                    </div>
+                                    <span id="gift-preview-card-label">Free Card</span>
+                                </div>
+                            </div>
+
+                            <div class="gift-preview-summary">
+                                <p id="gift-price-breakdown" class="scent-notes" style="margin-bottom: 6px;">
+                                    Choose 1 perfume to see total
+                                </p>
+                                <p id="gift-total-price" class="gift-total-amount">Total: Rs. 300</p>
+                                <p id="gift-builder-error" class="mini-feedback-msg" style="margin-top: 6px;"></p>
+                                <button type="button" id="add-custom-gift-box-btn" class="btn btn-dark"
+                                    style="margin-top: 10px;">
+                                    ADD MY GIFT BOX TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Story -->
+        <section id="story" class="section-block soft-surface">
+            <div class="container story-box">
+                <span class="eyebrow">Our Story</span>
+                <h2 class="section-title">Made With Love, Made For You</h2>
+                <p class="story-text">
+                    ScentStory makes soft, lovely perfumes that feel like a warm memory. Easy to wear every day.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand-logo">ScentStory</a>
+                <p>Lovely perfumes made in small batches with love.</p>
+                <form class="newsletter-form" action="#" method="post">
+                    <input type="email" placeholder="Enter your email" aria-label="Email address" required />
+                    <button type="submit" class="btn btn-dark">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <a href="collections.html">Collections</a>
+                <a href="#best-sellers">Best Sellers</a>
+                <a href="#moods">Shop by Mood</a>
+                <a href="#mini-perfumes">Mini Perfumes</a>
+                <a href="#gift-box">Gift Boxes</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Discover</h4>
+                <a href="about.html">Our Story</a>
+                <a href="collections.html">Perfume Notes</a>
+                <a href="#gift-box">Gift Ideas</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Client Care</h4>
+                <a href="cart.html">Shopping Bag</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="collections.html">FAQ</a>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 ScentStory. All rights reserved.</p>
+        </div>
+    </footer>
+    <script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+
+    <script defer src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
